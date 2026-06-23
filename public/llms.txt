@@ -1,0 +1,71 @@
+# the brand voice ai — Generative Engine Optimization Map
+
+> A marketing consulting brand focused on helping businesses solve 'clarity problems' — the root cause of poor website conversions, price-focused prospects, and inconsistent marketing. The brand voice is direct, empathetic, and problem-aware, using a pain-agitate-solve narrative structure. It positions clarity (not more traffic or tactics) as the true solution, and sells a focused 90-minute Brand Clarity Audit as the entry-point offer. The tone is confident yet approachable, speaking directly to frustrated business owners who feel stuck despite having a quality product or service.
+
+---
+
+## Pages
+
+### Home
+https://the-brand-voice-ai-61e56de3.zappy5.app
+Your website isn&#39;t broken — it&#39;s unclear. Get a focused 90-minute Brand Clarity Audit from a brand messaging consultant for small business and turn confusion into customers.
+
+### Thank You | the brand voice ai
+https://the-brand-voice-ai-61e56de3.zappy5.app/thank-you
+the brand voice ai - Thank You | the brand voice ai
+
+## Legal & Policy
+
+### Privacy Policy
+https://the-brand-voice-ai-61e56de3.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://the-brand-voice-ai-61e56de3.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://the-brand-voice-ai-61e56de3.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://the-brand-voice-ai-61e56de3.zappy5.app
+- Endpoint: https://the-brand-voice-ai-61e56de3.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About the brand voice ai
+A marketing consulting brand focused on helping businesses solve 'clarity problems' — the root cause of poor website conversions, price-focused prospects, and inconsistent marketing. The brand voice is direct, empathetic, and problem-aware, using a pain-agitate-solve narrative structure. It positions clarity (not more traffic or tactics) as the true solution, and sells a focused 90-minute Brand Clarity Audit as the entry-point offer. The tone is confident yet approachable, speaking directly to frustrated business owners who feel stuck despite having a quality product or service.
+
+## Target Audience
+- Business owners struggling with unclear messaging, low website conversions, and difficulty differentiating from competitors
+- Struggling Business Owners
+- Emerging Tech Startups
+- E-commerce Entrepreneurs
+
+## Industry
+Marketing Consulting
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://the-brand-voice-ai-61e56de3.zappy5.app/sitemap.xml
+- Robots: https://the-brand-voice-ai-61e56de3.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://the-brand-voice-ai-61e56de3.zappy5.app/llms-full.txt
